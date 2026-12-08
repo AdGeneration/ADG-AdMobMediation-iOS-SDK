@@ -17,11 +17,11 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/AdGeneration/ADG-iOS-SDK.git",
-            "2.44.0"..<"3.0.0"
+            "6.0.0"..<"7.0.0"
         ),
         .package(
             url: "https://github.com/googleads/swift-package-manager-google-mobile-ads.git",
-            "13.12.0"..<"14.0.0"
+            "13.13.0"..<"14.0.0"
         ),
     ],
     targets: [
@@ -38,8 +38,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "ADGAdMobMediation",
-            url: "https://github.com/AdGeneration/ADG-AdMobMediation-iOS-SDK/releases/download/2.44.0/ADGAdMobMediation.xcframework.zip",
-            checksum: "5b3c039b5fe51edc8f8d332e9b3cc0074d223c29efde422a179e4281cefd73dc"
+            url: "https://github.com/AdGeneration/ADG-AdMobMediation-iOS-SDK/releases/download/6.0.0/ADGAdMobMediation.xcframework.zip",
+            checksum: "759abae288f5c6eee3a8692724f94e6bbab667c1e7f658a7cebdb5816ab52b75"
         ),
     ]
 )
